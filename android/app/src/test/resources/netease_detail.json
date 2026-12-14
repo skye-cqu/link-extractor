@@ -1,0 +1,12 @@
+{
+  "songs": [
+    {
+      "id": 480262973,
+      "name": "1937",
+      "artists": [{"name": "Multi-Ego 猫踢狗 乐队"}],
+      "album": {"name": "Pieces of A Dream", "picUrl": "https://media.example/netease-cover.jpg"},
+      "duration": 318406,
+      "fee": 0
+    }
+  ]
+}

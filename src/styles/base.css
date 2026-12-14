@@ -1,0 +1,101 @@
+/* 全局基础样式:跟随系统字体,清掉各端默认样式 */
+page {
+  background-color: var(--bg);
+  color: var(--text-1);
+  font-size: 15px;
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "HarmonyOS Sans SC",
+    "MiSans", "Helvetica Neue", "Microsoft YaHei", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* 手机端不显示桌面浏览器式滚动条 */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+view,
+text,
+image,
+input,
+textarea,
+button,
+scroll-view {
+  box-sizing: border-box;
+}
+
+button {
+  padding: 0;
+  margin: 0;
+  line-height: inherit;
+  background: transparent;
+  border-radius: 0;
+  font-size: inherit;
+  color: inherit;
+}
+
+button::after {
+  border: none;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* 页面容器:左右 16,底部避开页签栏 */
+.page {
+  min-height: 100vh;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: calc(var(--window-bottom, 0px) + 24px);
+}
+
+/* 有底部操作栏的页面:底部避开操作栏 */
+.page--bar {
+  padding-bottom: calc(var(--window-bottom, 0px) + 88px);
+}
+
+/* 固定在底部的操作栏 */
+.bottom-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  padding-bottom: calc(8px + env(safe-area-inset-bottom));
+  background: var(--card);
+  box-shadow: var(--shadow-bar);
+}
+
+.ellipsis {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.ellipsis-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* 数字等宽,进度和计时跳动时不抖动 */
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius-lg);
+}

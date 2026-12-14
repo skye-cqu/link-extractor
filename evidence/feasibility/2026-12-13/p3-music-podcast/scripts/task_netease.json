@@ -1,0 +1,20 @@
+{
+  "platform": "netease",
+  "max_requests": 12,
+  "steps": [
+    {"name": "link1_short_bm8gPfsA", "type": "get", "url": "https://163cn.tv/bm8gPfsA", "max_hops": 4,
+     "extract": {"song_id_1": {"regex": "[?&]id=(\\d+)", "on": "final_url"}}},
+    {"name": "link1_song_detail", "type": "get", "url": "https://music.163.com/api/song/detail?id={song_id_1}&ids=%5B{song_id_1}%5D",
+     "headers": {"Referer": "http://music.163.com/api/"}},
+    {"name": "link1_lyric", "type": "get", "url": "https://music.163.com/api/song/lyric?id={song_id_1}&lv=-1&tv=-1",
+     "headers": {"Referer": "http://music.163.com/api/"}},
+    {"name": "link1_outer_url_range", "type": "range", "url": "https://music.163.com/song/media/outer/url?id={song_id_1}.mp3", "max_hops": 3},
+    {"name": "link2_short_bmFfmuzW", "type": "get", "url": "https://163cn.tv/bmFfmuzW", "max_hops": 4,
+     "extract": {"song_id_2": {"regex": "[?&]id=(\\d+)", "on": "final_url"}}},
+    {"name": "link2_song_detail", "type": "get", "url": "https://music.163.com/api/song/detail?id={song_id_2}&ids=%5B{song_id_2}%5D",
+     "headers": {"Referer": "http://music.163.com/api/"}},
+    {"name": "link2_lyric", "type": "get", "url": "https://music.163.com/api/song/lyric?id={song_id_2}&lv=-1&tv=-1",
+     "headers": {"Referer": "http://music.163.com/api/"}},
+    {"name": "link2_outer_url_range", "type": "range", "url": "https://music.163.com/song/media/outer/url?id={song_id_2}.mp3", "max_hops": 3}
+  ]
+}

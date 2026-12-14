@@ -1,0 +1,12 @@
+{
+  "platform": "ximalaya",
+  "max_requests": 12,
+  "steps": [
+    {"name": "tr1_tracks_json_47740352", "type": "get", "url": "https://m.ximalaya.com/tracks/47740352.json",
+     "extract": {"audio_1": {"regex": "\"play_path_64\":\"([^\"\\\\]+)"}}},
+    {"name": "tr1_range_audio", "type": "range", "url": "{audio_1}", "max_hops": 2},
+    {"name": "tr2_tracks_json_211393643", "type": "get", "url": "https://m.ximalaya.com/tracks/211393643.json",
+     "extract": {"audio_2": {"regex": "\"play_path_64\":\"([^\"\\\\]+)"}}},
+    {"name": "tr2_range_audio", "type": "range", "url": "{audio_2}", "max_hops": 2}
+  ]
+}

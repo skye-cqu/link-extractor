@@ -1,0 +1,60 @@
+/*
+ * 设计令牌。颜色值同时维护在 styles/tokens.ts(AppIcon 需要具体色值),
+ * tests/tokens.test.ts 会校验两边不漂移。
+ * 字号依据《微信小程序设计指南》:22 / 17 / 15 / 14 / 12
+ */
+:root, page {
+  /* 品牌 */
+  --brand: #6867F3;
+  --brand-strong: #5F60EE;
+  --brand-deep: #4B4CD6;
+  --brand-soft: #ECECFE;
+  --brand-soft-2: #DFE0FD;
+  --brand-gradient: linear-gradient(135deg, #7B7CF9 0%, #6867F3 52%, #5D5CEF 100%);
+
+  /* 文字 */
+  --text-1: #1A1A1A;
+  --text-2: #6B6B70;
+  --text-3: #8E8E93;
+  --text-4: #C5C5C9;
+
+  /* 线与面 */
+  --line: rgba(0, 0, 0, 0.06);
+  --bg: #F6F7FB;
+  --card: #FFFFFF;
+  --fill: #F2F3F5;
+
+  /* 语义色:图标和浅底用原色,文字用 -text 加深色(白底对比度 ≥ 4.5:1) */
+  --success: #00B578;
+  --success-text: #008453;
+  --success-soft: #E3F6EE;
+  --warning: #FF8F1F;
+  --warning-text: #B85000;
+  --warning-soft: #FFF1E3;
+  --danger: #FA5151;
+  --danger-text: #DC2626;
+  --danger-soft: #FEECEC;
+
+  /* 字号 */
+  --font-title-xl: 22px;
+  --font-title-lg: 20px;
+  --font-title: 17px;
+  --font-subtitle: 15px;
+  --font-body: 17px;
+  --font-caption: 14px;
+  --font-note: 12px;
+
+  /* 圆角 */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* 尺寸 */
+  --nav-height: 44px;
+  --tabbar-height: 50px;
+
+  /* 阴影:只用于浮层 */
+  --shadow-float: 0 8px 24px rgba(31, 35, 64, 0.12);
+  --shadow-bar: 0 -4px 16px rgba(31, 35, 64, 0.06);
+}

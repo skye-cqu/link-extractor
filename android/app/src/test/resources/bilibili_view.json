@@ -1,0 +1,13 @@
+{
+  "code": 0,
+  "message": "0",
+  "data": {
+    "bvid": "BV1qTyMz1EKj",
+    "aid": 123456,
+    "cid": 654321,
+    "title": "被嫌弃的番茄的一生：它到底背过多少黑锅？",
+    "desc": "从野生番茄到现代作物，它到底经历了什么？",
+    "duration": 415,
+    "pic": "https://media.example/bili-cover.jpg"
+  }
+}

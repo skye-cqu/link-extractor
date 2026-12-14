@@ -1,0 +1,34 @@
+[
+  {
+    "name": "flow-multi-video",
+    "url": "/#/pages/task/result?id=t_demo_multi_1",
+    "logs": [
+      "多视频资源:2 个",
+      "视频预览播放:00:02 / 00:48",
+      "左手柄拖动:入点 00:12\n出点 00:48",
+      "右手柄拖动:入点 00:12\n出点 00:36"
+    ],
+    "captures": [
+      {
+        "name": "result-multi",
+        "file": "evidence\\shots-debug-clip\\result-multi.png",
+        "errors": []
+      },
+      {
+        "name": "result-video-preview",
+        "file": "evidence\\shots-debug-clip\\result-video-preview.png",
+        "errors": []
+      },
+      {
+        "name": "result-clip-sheet",
+        "file": "evidence\\shots-debug-clip\\result-clip-sheet.png",
+        "errors": []
+      },
+      {
+        "name": "result-clip-dragged",
+        "file": "evidence\\shots-debug-clip\\result-clip-dragged.png",
+        "errors": []
+      }
+    ]
+  }
+]

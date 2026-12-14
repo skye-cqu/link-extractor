@@ -1,0 +1,20 @@
+{
+  "platform": "qishui",
+  "max_requests": 12,
+  "steps": [
+    {"name": "link1_short_iQfNnBfJ", "type": "get", "url": "https://qishui.douyin.com/s/iQfNnBfJ/",
+     "extract": {"track_id_1": {"regex": "track_id=(\\d+)", "on": "final_url"},
+                 "track_id_1b": {"regex": "track_id[\"'=:\\\\s]+(\\d{10,25})"}}},
+    {"name": "link1_seo_track", "type": "get", "url": "https://beta-luna.douyin.com/luna/h5/seo_track?track_id={track_id_1}&device_platform=web",
+     "extract": {"audio_1": {"regex": "\"main_play_url\":\"([^\"\\\\]+)"},
+                 "auth_1": {"regex": "\"play_auth\":\"([^\"\\\\]+)"},
+                 "title_1": {"regex": "\"name\":\"([^\"\\\\]{1,80})"}}},
+    {"name": "link1_range_noreferer", "type": "range", "url": "{audio_1}", "max_hops": 2},
+    {"name": "link2_short_imQw1YUw", "type": "get", "url": "https://qishui.douyin.com/s/imQw1YUw/",
+     "extract": {"track_id_2": {"regex": "track_id=(\\d+)", "on": "final_url"}}},
+    {"name": "link2_seo_track", "type": "get", "url": "https://beta-luna.douyin.com/luna/h5/seo_track?track_id={track_id_2}&device_platform=web",
+     "extract": {"audio_2": {"regex": "\"main_play_url\":\"([^\"\\\\]+)"},
+                 "auth_2": {"regex": "\"play_auth\":\"([^\"\\\\]+)"}}},
+    {"name": "link2_range_noreferer", "type": "range", "url": "{audio_2}", "max_hops": 2}
+  ]
+}

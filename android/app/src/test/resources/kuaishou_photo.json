@@ -1,0 +1,17 @@
+{
+  "photoPage": {
+    "result": 1,
+    "photo": {
+      "caption": "#赚钱小游戏 #热门小游戏 左下角玩游戏 真的可以!",
+      "photoType": "VIDEO",
+      "duration": 39879,
+      "userName": "测试作者",
+      "mainMvUrls": [
+        {"url": "https://media.example/kuaishou.mp4"}
+      ],
+      "coverUrls": [
+        {"url": "https://media.example/kuaishou-cover.jpg"}
+      ]
+    }
+  }
+}

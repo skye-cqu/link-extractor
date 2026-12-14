@@ -1,0 +1,12 @@
+{
+  "platform": "xiaoyuzhou",
+  "max_requests": 12,
+  "steps": [
+    {"name": "ep1_page_6888a014", "type": "get", "url": "https://www.xiaoyuzhoufm.com/episode/6888a0148e06fe8de74811af",
+     "extract": {"audio_1": {"regex": "https://media\\.xyzcdn\\.net/[^\"'<>\\\\ ]+\\.(?:m4a|mp3)"}}},
+    {"name": "ep1_range_audio", "type": "range", "url": "{audio_1}", "max_hops": 2},
+    {"name": "ep2_page_672b8132", "type": "get", "url": "https://www.xiaoyuzhoufm.com/episode/672b81326c53cd405a74f3b0",
+     "extract": {"audio_2": {"regex": "https://media\\.xyzcdn\\.net/[^\"'<>\\\\ ]+\\.(?:m4a|mp3)"}}},
+    {"name": "ep2_range_audio", "type": "range", "url": "{audio_2}", "max_hops": 2}
+  ]
+}

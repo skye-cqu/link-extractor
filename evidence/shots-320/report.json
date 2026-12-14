@@ -1,0 +1,451 @@
+[
+  {
+    "name": "home",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "home",
+        "file": "evidence\\shots-320\\home.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "mine",
+    "url": "/#/pages/mine/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "mine",
+        "file": "evidence\\shots-320\\mine.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-text",
+    "url": "/#/pages/task/result?id=t_demo_text_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-text",
+        "file": "evidence\\shots-320\\result-text.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-long-count",
+    "url": "/#/pages/task/result?id=t_demo_long_text_1",
+    "logs": [
+      "长字数布局:1.2 亿 字 · 含时间戳，信息右缘 288.0 / 状态左缘 304.0"
+    ],
+    "captures": [
+      {
+        "name": "result-long-count",
+        "file": "evidence\\shots-320\\result-long-count.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-video",
+    "url": "/#/pages/task/result?id=t_demo_video_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-video",
+        "file": "evidence\\shots-320\\result-video.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-audio",
+    "url": "/#/pages/task/result?id=t_demo_audio_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-audio",
+        "file": "evidence\\shots-320\\result-audio.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-images",
+    "url": "/#/pages/task/result?id=t_demo_image_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-images",
+        "file": "evidence\\shots-320\\result-images.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-multi",
+    "url": "/#/pages/task/result?id=t_demo_multi_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-multi",
+        "file": "evidence\\shots-320\\result-multi.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-bgm",
+    "url": "/#/pages/task/result?id=t_demo_bgm_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-bgm",
+        "file": "evidence\\shots-320\\result-bgm.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "history",
+    "url": "/#/pages/history/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "history",
+        "file": "evidence\\shots-320\\history.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "faq",
+    "url": "/#/pages/faq/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "faq",
+        "file": "evidence\\shots-320\\faq.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "settings",
+    "url": "/#/pages/settings/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "settings",
+        "file": "evidence\\shots-320\\settings.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "model-api",
+    "url": "/#/pages/model-api/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "model-api",
+        "file": "evidence\\shots-320\\model-api.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "about",
+    "url": "/#/pages/about/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "about",
+        "file": "evidence\\shots-320\\about.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "url": "/#/pages/agreement/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "privacy",
+        "file": "evidence\\shots-320\\privacy.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-link-errors",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "link-error-empty",
+        "file": "evidence\\shots-320\\link-error-empty.png",
+        "errors": []
+      },
+      {
+        "name": "link-error-no-url",
+        "file": "evidence\\shots-320\\link-error-no-url.png",
+        "errors": []
+      },
+      {
+        "name": "link-error-unsupported",
+        "file": "evidence\\shots-320\\link-error-unsupported.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-recognize",
+    "url": "/#/pages/home/index",
+    "logs": [
+      "平台标签收起时 2 行",
+      "首页主按钮:开始识别",
+      "长内容输入框:1352 字 / 固定 144px / 可滚动",
+      "清空后输入框保持固定高度",
+      "作品页主操作:保存到相册",
+      "作品页次级操作:转写文字"
+    ],
+    "captures": [
+      {
+        "name": "home-choice-empty",
+        "file": "evidence\\shots-320\\home-choice-empty.png",
+        "errors": []
+      },
+      {
+        "name": "home-platforms-expanded",
+        "file": "evidence\\shots-320\\home-platforms-expanded.png",
+        "errors": []
+      },
+      {
+        "name": "home-choice-video",
+        "file": "evidence\\shots-320\\home-choice-video.png",
+        "errors": []
+      },
+      {
+        "name": "home-input-long",
+        "file": "evidence\\shots-320\\home-input-long.png",
+        "errors": []
+      },
+      {
+        "name": "recognize-modal",
+        "file": "evidence\\shots-320\\recognize-modal.png",
+        "errors": []
+      },
+      {
+        "name": "result-recognized",
+        "file": "evidence\\shots-320\\result-recognized.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-multi-video",
+    "url": "/#/pages/task/result?id=t_demo_multi_1",
+    "logs": [
+      "多视频资源:2 个",
+      "视频预览播放:00:02 / 00:48",
+      "左手柄拖动:入点 00:12\n出点 00:48",
+      "右手柄拖动:入点 00:12\n出点 00:36"
+    ],
+    "captures": [
+      {
+        "name": "result-multi",
+        "file": "evidence\\shots-320\\result-multi.png",
+        "errors": []
+      },
+      {
+        "name": "result-video-preview",
+        "file": "evidence\\shots-320\\result-video-preview.png",
+        "errors": []
+      },
+      {
+        "name": "result-clip-sheet",
+        "file": "evidence\\shots-320\\result-clip-sheet.png",
+        "errors": []
+      },
+      {
+        "name": "result-clip-dragged",
+        "file": "evidence\\shots-320\\result-clip-dragged.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-gallery-select",
+    "url": "/#/pages/task/result?id=t_demo_image_1",
+    "logs": [
+      "图集已选:已选 7/9",
+      "图集主操作:保存所选 (7)",
+      "图片预览切换:1 / 7 → 3 / 7"
+    ],
+    "captures": [
+      {
+        "name": "result-gallery-all",
+        "file": "evidence\\shots-320\\result-gallery-all.png",
+        "errors": []
+      },
+      {
+        "name": "result-gallery-selected",
+        "file": "evidence\\shots-320\\result-gallery-selected.png",
+        "errors": []
+      },
+      {
+        "name": "result-image-preview",
+        "file": "evidence\\shots-320\\result-image-preview.png",
+        "errors": []
+      },
+      {
+        "name": "result-image-preview-next",
+        "file": "evidence\\shots-320\\result-image-preview-next.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-extract-video",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "extract-modal-fetch",
+        "file": "evidence\\shots-320\\extract-modal-fetch.png",
+        "errors": []
+      },
+      {
+        "name": "extract-modal-done",
+        "file": "evidence\\shots-320\\extract-modal-done.png",
+        "errors": []
+      },
+      {
+        "name": "result-video-new",
+        "file": "evidence\\shots-320\\result-video-new.png",
+        "errors": []
+      },
+      {
+        "name": "result-more-sheet",
+        "file": "evidence\\shots-320\\result-more-sheet.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-extract-video-wide",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-video-wide",
+        "file": "evidence\\shots-320\\result-video-wide.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-extract-text",
+    "url": "/#/pages/task/result?id=t_demo_text_1",
+    "logs": [
+      "文稿页签:上留 4.0 / 下留 4.0px",
+      "复制文字:出现“已复制”提示"
+    ],
+    "captures": [
+      {
+        "name": "result-text-new",
+        "file": "evidence\\shots-320\\result-text-new.png",
+        "errors": []
+      },
+      {
+        "name": "result-timestamp",
+        "file": "evidence\\shots-320\\result-timestamp.png",
+        "errors": []
+      },
+      {
+        "name": "result-srt",
+        "file": "evidence\\shots-320\\result-srt.png",
+        "errors": []
+      },
+      {
+        "name": "result-export-sheet",
+        "file": "evidence\\shots-320\\result-export-sheet.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-extract-failed",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "extract-modal-failed",
+        "file": "evidence\\shots-320\\extract-modal-failed.png",
+        "errors": []
+      },
+      {
+        "name": "result-after-retry",
+        "file": "evidence\\shots-320\\result-after-retry.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-extract-cancel",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "extract-modal-running",
+        "file": "evidence\\shots-320\\extract-modal-running.png",
+        "errors": []
+      },
+      {
+        "name": "extract-cancel-confirm",
+        "file": "evidence\\shots-320\\extract-cancel-confirm.png",
+        "errors": []
+      },
+      {
+        "name": "after-cancel",
+        "file": "evidence\\shots-320\\after-cancel.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-history",
+    "url": "/#/pages/history/index",
+    "logs": [
+      "历史筛选:上留 4.0 / 下留 4.0px",
+      "批量删除 2 条后列表剩余:7 条"
+    ],
+    "captures": [
+      {
+        "name": "history-failed",
+        "file": "evidence\\shots-320\\history-failed.png",
+        "errors": []
+      },
+      {
+        "name": "history-edit",
+        "file": "evidence\\shots-320\\history-edit.png",
+        "errors": []
+      },
+      {
+        "name": "history-delete-dialog",
+        "file": "evidence\\shots-320\\history-delete-dialog.png",
+        "errors": []
+      },
+      {
+        "name": "history-after-delete",
+        "file": "evidence\\shots-320\\history-after-delete.png",
+        "errors": []
+      }
+    ]
+  }
+]

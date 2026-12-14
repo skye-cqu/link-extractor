@@ -1,0 +1,281 @@
+[
+  {
+    "name": "home",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "home",
+        "file": "evidence\\shots\\home.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "mine",
+    "url": "/#/pages/mine/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "mine",
+        "file": "evidence\\shots\\mine.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "progress",
+    "url": "/#/pages/task/progress?id=t_demo_link_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "progress",
+        "file": "evidence\\shots\\progress.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result",
+    "url": "/#/pages/task/result?id=t_demo_audio_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result",
+        "file": "evidence\\shots\\result.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "result-gallery",
+    "url": "/#/pages/task/result?id=t_demo_image_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "result-gallery",
+        "file": "evidence\\shots\\result-gallery.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "history",
+    "url": "/#/pages/history/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "history",
+        "file": "evidence\\shots\\history.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "faq",
+    "url": "/#/pages/faq/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "faq",
+        "file": "evidence\\shots\\faq.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "settings",
+    "url": "/#/pages/settings/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "settings",
+        "file": "evidence\\shots\\settings.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "model-api",
+    "url": "/#/pages/model-api/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "model-api",
+        "file": "evidence\\shots\\model-api.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "about",
+    "url": "/#/pages/about/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "about",
+        "file": "evidence\\shots\\about.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "privacy",
+    "url": "/#/pages/agreement/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "privacy",
+        "file": "evidence\\shots\\privacy.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-link-errors",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "link-error-empty",
+        "file": "evidence\\shots\\link-error-empty.png",
+        "errors": []
+      },
+      {
+        "name": "link-error-no-url",
+        "file": "evidence\\shots\\link-error-no-url.png",
+        "errors": []
+      },
+      {
+        "name": "link-error-unsupported",
+        "file": "evidence\\shots\\link-error-unsupported.png",
+        "errors": []
+      },
+      {
+        "name": "link-filled",
+        "file": "evidence\\shots\\link-filled.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-link-types",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "detected-audio",
+        "file": "evidence\\shots\\detected-audio.png",
+        "errors": []
+      },
+      {
+        "name": "detected-gallery",
+        "file": "evidence\\shots\\detected-gallery.png",
+        "errors": []
+      },
+      {
+        "name": "detected-article",
+        "file": "evidence\\shots\\detected-article.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-link-success",
+    "url": "/#/pages/home/index",
+    "logs": [
+      "复制文案:出现“已复制”提示",
+      "剪贴板内容开头:三分钟，带你看完这次更新的四个重点。\r\n第一，首"
+    ],
+    "captures": [
+      {
+        "name": "progress-link",
+        "file": "evidence\\shots\\progress-link.png",
+        "errors": []
+      },
+      {
+        "name": "result-text",
+        "file": "evidence\\shots\\result-text.png",
+        "errors": []
+      },
+      {
+        "name": "result-timestamp",
+        "file": "evidence\\shots\\result-timestamp.png",
+        "errors": []
+      },
+      {
+        "name": "result-srt",
+        "file": "evidence\\shots\\result-srt.png",
+        "errors": []
+      },
+      {
+        "name": "result-export-sheet",
+        "file": "evidence\\shots\\result-export-sheet.png",
+        "errors": []
+      },
+      {
+        "name": "result-more-sheet",
+        "file": "evidence\\shots\\result-more-sheet.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-progress-failed",
+    "url": "/#/pages/home/index",
+    "logs": [],
+    "captures": [
+      {
+        "name": "progress-failed",
+        "file": "evidence\\shots\\progress-failed.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-progress-cancel",
+    "url": "/#/pages/task/progress?id=t_demo_link_1",
+    "logs": [],
+    "captures": [
+      {
+        "name": "progress-cancel-dialog",
+        "file": "evidence\\shots\\progress-cancel-dialog.png",
+        "errors": []
+      },
+      {
+        "name": "after-cancel",
+        "file": "evidence\\shots\\after-cancel.png",
+        "errors": []
+      }
+    ]
+  },
+  {
+    "name": "flow-history",
+    "url": "/#/pages/history/index",
+    "logs": [
+      "批量删除 2 条后列表剩余:3 条"
+    ],
+    "captures": [
+      {
+        "name": "history-failed",
+        "file": "evidence\\shots\\history-failed.png",
+        "errors": []
+      },
+      {
+        "name": "history-edit",
+        "file": "evidence\\shots\\history-edit.png",
+        "errors": []
+      },
+      {
+        "name": "history-delete-dialog",
+        "file": "evidence\\shots\\history-delete-dialog.png",
+        "errors": []
+      },
+      {
+        "name": "history-after-delete",
+        "file": "evidence\\shots\\history-after-delete.png",
+        "errors": []
+      }
+    ]
+  }
+]

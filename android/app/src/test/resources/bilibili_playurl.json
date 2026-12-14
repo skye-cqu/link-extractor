@@ -1,0 +1,15 @@
+{
+  "code": 0,
+  "data": {
+    "dash": {
+      "video": [
+        {"id": 32, "width": 854, "height": 480, "bandwidth": 900000, "baseUrl": "https://media.example/bili-480.m4s"},
+        {"id": 16, "width": 640, "height": 360, "bandwidth": 500000, "baseUrl": "https://media.example/bili-360.m4s"}
+      ],
+      "audio": [
+        {"id": 30216, "bandwidth": 64000, "baseUrl": "https://media.example/bili-audio-64.m4s"},
+        {"id": 30280, "bandwidth": 192000, "baseUrl": "https://media.example/bili-audio.m4s"}
+      ]
+    }
+  }
+}

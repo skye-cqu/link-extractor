@@ -1,0 +1,12 @@
+{
+  "platform": "qishui3",
+  "max_requests": 12,
+  "seed_vars_from": {
+    "audio_1": {"file": "D:/Projects/视频语音转文字/evidence/feasibility/2026-12-13/p3-music-podcast/raw/qishui/link1_short_iQfNnBfJ.txt", "regex": "\"url\":\"(https:[^\"]*douyinvod[^\"]*)\""},
+    "audio_2": {"file": "D:/Projects/视频语音转文字/evidence/feasibility/2026-12-13/p3-music-podcast/raw/qishui/link2_short_imQw1YUw.txt", "regex": "\"url\":\"(https:[^\"]*douyinvod[^\"]*)\""}
+  },
+  "steps": [
+    {"name": "link1_range_sharepage_audio", "type": "range", "url": "{audio_1}", "max_hops": 2},
+    {"name": "link2_range_sharepage_audio", "type": "range", "url": "{audio_2}", "max_hops": 2}
+  ]
+}

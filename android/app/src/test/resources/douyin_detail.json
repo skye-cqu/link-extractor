@@ -1,0 +1,45 @@
+{
+  "status_code": 0,
+  "aweme_detail": {
+    "aweme_id": "7717680352180866358",
+    "aweme_type": 0,
+    "desc": "1000万玩家实时排行榜：加分+查名次怎么1ms秒杀？ 1000万玩家同时冲榜、每秒5万人改分，点开既要前100名又要1毫秒算出“我排第3482910名”，第一反应想红黑树(打1)还是带跨度跳表(打2)？对比有序数组搬移4200ms卡爆 vs 4层跳表高架桥刻下span跨度路牌20跳累加0.03ms直出精确名次，再揭秘同分先来后到64位复合键巧解！十秒思考：跳表随机升层为何工业界常选1/4概率而非1/2？留言写见解！",
+    "duration": 223902,
+    "video": {
+      "duration": 223902,
+      "width": 1280,
+      "height": 720,
+      "bit_rate": [
+        {
+          "bit_rate": 500000,
+          "gear_name": "360p",
+          "quality_type": "lower",
+          "play_addr": {
+            "data_size": 2000000,
+            "width": 640,
+            "height": 360,
+            "url_list": ["https://media.example/douyin-360.mp4"]
+          }
+        },
+        {
+          "bit_rate": 1200000,
+          "gear_name": "720p",
+          "quality_type": "normal",
+          "play_addr": {
+            "data_size": 6635003,
+            "width": 1280,
+            "height": 720,
+            "url_list": ["https://media.example/douyin-720.mp4"]
+          }
+        }
+      ]
+    },
+    "text_extra": [
+      {"hashtag_name": "算法面试"},
+      {"hashtag_name": "数据结构"},
+      {"hashtag_name": "跳表"},
+      {"hashtag_name": "Redis"},
+      {"hashtag_name": "大厂面试"}
+    ]
+  }
+}
